@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 7-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,13 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1130" height="738" alt="Screenshot 2026-12-07 230503" src="https://github.com/user-attachments/assets/abed1ba7-4c19-4eb3-9e05-bdfafbf802d8" />
+<img width="1138" height="733" alt="Screenshot 2026-12-07 230441" src="https://github.com/user-attachments/assets/b20882f5-07ec-4409-bb89-7134cc19263e" />
+<img width="1114" height="702" alt="Screenshot 2026-12-07 230419" src="https://github.com/user-attachments/assets/f908796e-f98b-4aa6-a047-2263cb39e919" />
 
-### Name:
-### Register Number:
+
+### Name: Aishlyn Blessy Joseph
+### Register Number:26019627
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
